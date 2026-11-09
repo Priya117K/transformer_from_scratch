@@ -1,3 +1,4 @@
+
 from datasets import load_dataset
 from tokenizers import Tokenizer
 from tokenizers.models import WordLevel
@@ -50,3 +51,4 @@ if __name__ == "__main__":
     it_tokenizer.save("data/tokenizer_it.json")
     
     print("Tokenizers successfully trained and saved in the 'data/' folder! 🚀")
+    
