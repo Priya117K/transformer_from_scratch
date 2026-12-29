@@ -132,6 +132,7 @@ The model is trained on approximately 32,000 parallel sentence pairs.
 Each pair consists of an English sentence and its corresponding Italian translation. Custom word-level tokenizers prepare the text for training and generation.
 
 🔗 Dataset: [Hugging Face — OPUS Books](https://huggingface.co/datasets/Helsinki-NLP/opus_books)
+(Now it's been updated to 33K sentence pairs ) : https://object.pouta.csc.fi/OPUS-Books/v1/moses/en-it.txt.zip
 
 ##  Evaluation & Interpretability
 
